@@ -2,10 +2,11 @@ import { extendTheme } from '@chakra-ui/react';
 
 const colors = {
   brand: {
-    primary: '#2C5282', // Deep blue
+    primary: '#0B6FA8', // Logo deep blue
+    accent: '#78C4EE', // Logo light blue
     secondary: '#E53E3E', // Red accent
     tertiary: '#2D3748', // Dark gray
-    light: '#EDF2F7', // Light gray
+    light: '#EAF5FC', // Light blue tint
   },
 };
 

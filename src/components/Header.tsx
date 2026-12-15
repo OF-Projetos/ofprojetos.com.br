@@ -24,7 +24,7 @@ const Header = () => {
 
   return (
     <Box bg="white" px={4} boxShadow="sm">
-      <Flex h={16} alignItems="center" justifyContent="space-between">
+      <Flex h={{ base: 20, md: 24 }} alignItems="center" justifyContent="space-between">
         <ChakraLink as={Link} to="/">
           <Logo size="md" />
         </ChakraLink>
